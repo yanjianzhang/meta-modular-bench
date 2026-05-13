@@ -1,0 +1,38 @@
+{
+  "pipeline": "",
+  "final_metric": "",
+  "judge_model": "",
+  "samples": [],
+  "modules": [
+    {
+      "name": "",
+      "type": "",
+      "input_artifacts": [],
+      "output_artifacts": [],
+      "micro_benchmark": {
+        "name": "",
+        "metric": "",
+        "oracle": "",
+        "stress_cases": []
+      },
+      "results": {
+        "score": null,
+        "confidence": "unknown",
+        "failure_modes": []
+      },
+      "classification": {
+        "health": "unknown",
+        "importance": "medium",
+        "optimization_difficulty": "medium",
+        "priority_quadrant": "needs_measurement"
+      },
+      "next_action": ""
+    }
+  ],
+  "priority_quadrants": {
+    "high_importance_easier_wins": [],
+    "high_importance_harder_bets": [],
+    "lower_importance_easy_hygiene": [],
+    "lower_priority_avoid_overinvesting": []
+  }
+}
